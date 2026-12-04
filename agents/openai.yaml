@@ -4,4 +4,4 @@ interface:
   default_prompt: "Audit, bootstrap, evaluate, or minimally update repository-level AGENTS.md using current repository evidence and durable governance rules."
 
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

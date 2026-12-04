@@ -21,7 +21,7 @@
 依赖缺失或不兼容时，报告具体缺口并停止安装，不自动安装其他 Skill 或改写共享文件。
 依赖就绪后，仅将本 Skill 的 SKILL.md、agents/ 和 references/ 安装到 $HOME/.agents/skills/repository-governance/，保留原有结构与内容。
 已有内容一致则不重复写入；更新前备份旧内容，如有本地定制冲突，展示差异后等我决定。
-检查 Skill 名称、allow_implicit_invocation: false、引用解析和宿主发现情况，报告安装路径、commit 和验证结果。安装时不调用本 Skill。
+检查 Skill 名称、所选版本的 allow_implicit_invocation 配置、引用解析和宿主发现情况，报告安装路径、commit 和验证结果。安装时不调用本 Skill。
 ```
 
 当前版本引用未随本仓提供的公共合同及适用的关联 Skill 合同，运行前需由本机环境提供兼容依赖。缺失依赖会在安装前列出。
@@ -53,6 +53,6 @@ $repository-governance
 
 - [SKILL.md](SKILL.md)：职责和执行方法。
 - [专属合同](references/agents-contract.md)：输入、依赖、输出与判定规则。
-- [agents/openai.yaml](agents/openai.yaml)：调用配置，已关闭隐式调用。
+- [agents/openai.yaml](agents/openai.yaml)：显式与隐式调用配置。
 
 Codex 的安装目录和调用方式见 [官方 Skill 文档](https://learn.chatgpt.com/docs/build-skills)。许可证见 [LICENSE](LICENSE)。

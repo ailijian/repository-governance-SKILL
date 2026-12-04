@@ -1,7 +1,7 @@
 ---
 name: repository-governance
 description: >-
-  Establish, audit, evaluate candidates for, and apply explicitly approved minimal updates to repository-level AGENTS.md containing durable repository guidance. Use only when the user explicitly selects or invokes this Skill to bootstrap or normalize a repository AGENTS.md, audit repository governance, decide whether a candidate belongs in AGENTS.md, or apply an approved governance update. Do not use for ordinary coding, product or architecture design, delivery baselines or plans, Stage implementation or acceptance, routine code review, documentation maintenance, CI or test changes, or temporary Delivery rules.
+  Establish, audit, evaluate candidates for, and apply explicitly approved minimal updates to repository-level AGENTS.md containing durable repository guidance. The user or agent may select this Skill within the authorized scope to bootstrap or normalize a repository AGENTS.md, audit repository governance, decide whether a candidate belongs in AGENTS.md, or apply an approved governance update. Do not use for ordinary coding, product or architecture design, delivery baselines or plans, Stage implementation or acceptance, routine code review, documentation maintenance, CI or test changes, or temporary Delivery rules.
 ---
 
 # Repository Governance
@@ -32,7 +32,7 @@ Do not copy a global principle, Skill algorithm, authoritative document, current
 
 ## Enforce invocation and mutation boundaries
 
-- Operate only after the user explicitly selects or invokes this Skill.
+- The user may invoke this Skill explicitly, or the agent may select it when the authorized task calls for repository governance.
 - Select exactly one operation from Bootstrap / Normalize, Audit, Evaluate Candidate, or Apply Approved Update.
 - Treat Audit and Evaluate Candidate as read-only.
 - Modify a Repo `AGENTS.md` during Bootstrap / Normalize only when the user explicitly asks to create, initialize, optimize, or normalize it.

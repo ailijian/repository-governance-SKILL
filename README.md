@@ -22,7 +22,7 @@ Read SKILL.md, agents/openai.yaml, and references/ first. Check existing externa
 If dependencies are missing or incompatible, report the gaps and stop installation. Do not install other Skills or rewrite shared files automatically.
 When dependencies are ready, install only this Skill's SKILL.md, agents/, and references/ at $HOME/.agents/skills/repository-governance/, preserving structure and content.
 Leave identical content unchanged. Back up before updating; show conflicting local customizations and wait for my decision.
-Check the Skill name, allow_implicit_invocation: false, reference resolution, and host discovery. Report the installation path, commit, and verification results. Do not invoke this Skill during installation.
+Check the Skill name, the selected version's allow_implicit_invocation setting, reference resolution, and host discovery. Report the installation path, commit, and verification results. Do not invoke this Skill during installation.
 ```
 
 This version references public contracts and applicable related Skill contracts that are not included in this repository; compatible dependencies must already be available locally. Missing dependencies are reported before installation.
@@ -54,6 +54,6 @@ Select one operation per request. `Evaluate Candidate` assesses a proposed rule'
 
 - [SKILL.md](SKILL.md): responsibilities and execution method.
 - [Dedicated contract](references/agents-contract.md): inputs, dependencies, outputs, and decision rules.
-- [agents/openai.yaml](agents/openai.yaml): invocation configuration; implicit invocation is disabled.
+- [agents/openai.yaml](agents/openai.yaml): explicit and implicit invocation settings.
 
 See the [official Skill documentation](https://learn.chatgpt.com/docs/build-skills) for Codex installation locations and invocation. License: [LICENSE](LICENSE).
